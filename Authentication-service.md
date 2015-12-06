@@ -7,12 +7,7 @@ The platform takes an auth request and tells metagame the user's:
 
 # API
 ## /auth/login
-Params:
-```json
-{
-	// varies depending on the platform
-}
-```
+Params: Varies per-platform
 
 Response:
 ```json
